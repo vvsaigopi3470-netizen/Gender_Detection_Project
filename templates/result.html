@@ -1,0 +1,35 @@
+<!-- templates/result.html -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Prediction Result</h1>
+
+<h2>Name: {{ name }}</h2>
+
+{% if gender == "Male" %}
+<div class="male">
+👨 Male
+</div>
+
+{% else %}
+<div class="female">
+👩 Female
+</div>
+
+{% endif %}
+
+<a href="/">Try Again</a>
+
+</div>
+
+</body>
+</html>
